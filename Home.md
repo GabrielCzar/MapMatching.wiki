@@ -3,8 +3,8 @@ Welcome to the Map Matching wiki!
 
 # Table of contents
 
-- [Introduction](https://github.com/GabrielCzar/MapMatching/wiki/Introduction)
-- [Pre Processing](https://github.com/GabrielCzar/MapMatching/wiki/Pre-Processing)
-- [Tools](/Tools)
-- [Output](/Output)
-- [How to use](/How-to-use)
+- [Introduction](/GabrielCzar/MapMatching/wiki/Introduction)
+- [Pre Processing](/GabrielCzar/MapMatching/wiki/Pre-Processing)
+- [Tools](/GabrielCzar/MapMatching/wiki/Tools)
+- [Output](/GabrielCzar/MapMatching/wiki/Output)
+- [How to use](/GabrielCzar/MapMatching/wiki/How-to-use)
