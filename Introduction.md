@@ -4,9 +4,9 @@ Esse **[Map Matching](https://en.wikipedia.org/wiki/Map_matching)** utiliza o [G
 - Suprir a falta das timestamps nas coordenadas 
 - Padronizar a saida para servir de entrada para outra aplicação. 
 
-_Antes de tudo deve se atentar que existem duas definições de coordenadas, aquelas que ainda não foram alinhadas e aquelas que ja foram alinhadas (através do Map Matching do Graph Hopper). As coordenadas não alinhadas serão chamadas de coordenadas iniciais._
-
 ##### Idéia Geral 
+
+_Antes de tudo deve se atentar que existem duas definições de coordenadas, aquelas que ainda não foram alinhadas e aquelas que ja foram alinhadas (através do Map Matching do Graph Hopper). As coordenadas não alinhadas serão chamadas de coordenadas iniciais._
 
 Nessa primeira etapa foi definido o algoritmo para suprir a falta de timestamps. A abordagem utilizada se basea num ponto inicial com timestamp e coordenada e a partir desse ponto definir a timestamp do proximo ponto baseando-se numa 
 [velocidade media](https://study.com/academy/lesson/calculating-average-speed-formula-practice-problems.html) do percursso.
