@@ -23,4 +23,9 @@ Segue as bibliotecas utilizadas na API e ferramentas auxiliares.
 >>> use to run the app
 
 - [JitPack](https://jitpack.io/)
->>> use to publish libraries from github repositories
+>>> use to publish libraries from github 
+
+### Tools
+
+- [Intellij Idea](https://www.jetbrains.com/idea/)
+>>> IDE to execute java/kotlin applications
